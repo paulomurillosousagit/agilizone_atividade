@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Carlos", "lat": -3.7172, "lng": -38.5433, "status": "available" },
+  { "id": 2, "name": "Ana", "lat": -3.7300, "lng": -38.5100, "status": "available" },
+  { "id": 3, "name": "Bruno", "lat": -3.7500, "lng": -38.5800, "status": "busy" }
+]

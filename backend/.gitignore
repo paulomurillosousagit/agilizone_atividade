@@ -1,0 +1,12 @@
+node_modules/
+
+# Ignorar arquivos de ambiente
+.env
+
+# Ignorar builds
+dist/
+
+# Ignorar logs
+*.log
+
+*-lock.json

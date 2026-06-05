@@ -1,0 +1,5 @@
+[
+  { "id": 101, "pickup_lat": -3.7200, "pickup_lng": -38.5400, "created_at": "2026-06-04T18:00:00Z" },
+  { "id": 102, "pickup_lat": -3.7400, "pickup_lng": -38.5200, "created_at": "2026-06-04T18:05:00Z" },
+  { "id": 103, "pickup_lat": -3.7600, "pickup_lng": -38.5900, "created_at": "2026-06-04T18:10:00Z" }
+]
